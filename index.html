@@ -78,8 +78,8 @@
                             </tr>
                             <tr>
                                 <td class="font-medium">Thứ Ba</td>
-                                <td>Nghiên cứu chuyên môn (Nhiệm vụ 2)</td>
-                                <td>Báo cáo 1-2 trang có DOI (Consensus/NotebookLM)</td>
+                                <td>Tổng hợp & Phân tích Y văn (Nhiệm vụ 2)</td>
+                                <td>01 Báo cáo PDF & 01 Audio Podcast (Tạo 100% từ NotebookLM)</td>
                             </tr>
                             <tr>
                                 <td class="font-medium">Thứ Tư</td>
@@ -88,13 +88,13 @@
                             </tr>
                             <tr>
                                 <td class="font-medium">Thứ Năm</td>
-                                <td>Phân tích dữ liệu (Nhiệm vụ 4)</td>
-                                <td>PDF Phân tích RCT hoặc Excel tồn kho thuốc</td>
+                                <td>Rút trích & Đơn giản hóa tài liệu (Nhiệm vụ 4)</td>
+                                <td>01 Bảng tra cứu nhanh (Tóm tắt từ tài liệu dài/Tiếng Anh)</td>
                             </tr>
                             <tr>
                                 <td class="font-medium">Thứ Sáu</td>
                                 <td>Tự động hóa (Nhiệm vụ 5)</td>
-                                <td>Kích hoạt workflow Antigravity trong Drive</td>
+                                <td>Workflow "5 phút buổi sáng" (Gmail, Drive, Calendar)</td>
                             </tr>
                             <tr>
                                 <td class="font-medium">Thứ Bảy</td>
@@ -178,9 +178,9 @@
                             </tr>
                             <tr>
                                 <td class="font-bold text-slate-400">02</td>
-                                <td class="font-semibold">Nghiên cứu chuyên môn</td>
-                                <td>Consensus/Perplexity + NotebookLM</td>
-                                <td>01 File PDF báo cáo 1-2 trang (có DOI)</td>
+                                <td class="font-semibold">Tổng hợp & Phân tích Y văn</td>
+                                <td>NotebookLM</td>
+                                <td>01 Báo cáo PDF (từ Guideline/RCT) + 01 Audio Overview (Podcast)</td>
                             </tr>
                             <tr>
                                 <td class="font-bold text-slate-400">03</td>
@@ -190,40 +190,89 @@
                             </tr>
                             <tr>
                                 <td class="font-bold text-slate-400">04</td>
-                                <td class="font-semibold">Phân tích tài liệu/dữ liệu</td>
-                                <td>Claude Desktop + Codex</td>
-                                <td>01 File PDF báo cáo tóm tắt kèm biểu đồ</td>
+                                <td class="font-semibold">Rút trích & Đơn giản hóa tài liệu</td>
+                                <td>ChatGPT / Claude</td>
+                                <td>01 Bảng tra cứu nhanh (Tóm tắt từ tài liệu dài/Tiếng Anh)</td>
                             </tr>
                             <tr>
                                 <td class="font-bold text-slate-400">05</td>
-                                <td class="font-semibold">Tự động hóa quy trình</td>
-                                <td>Antigravity (Workflow)</td>
-                                <td>02 Ảnh screenshot (Workflow Active & Kết quả)</td>
+                                <td class="font-semibold">Tự động hóa: Workflow "5 phút buổi sáng"</td>
+                                <td>Gemini</td>
+                                <td>01 Ảnh screenshot bản AI tổng hợp từ Gmail, Drive, Calendar</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div class="bg-slate-800 text-slate-200 p-6 rounded-xl">
-                    <h3 class="text-teal-400 font-bold mb-3 flex items-center">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <!-- Tiêu chí chấm điểm -->
+                <div class="lg:col-span-1 bg-slate-800 text-slate-200 p-6 rounded-xl flex flex-col justify-center">
+                    <h3 class="text-teal-400 font-bold mb-4 flex items-center text-lg">
                         <span class="mr-2">🎯</span> Tiêu chí chấm điểm
                     </h3>
-                    <ul class="space-y-2 text-sm">
-                        <li class="flex justify-between"><span>Đầy đủ 05 nhiệm vụ</span><span class="text-white">30%</span></li>
-                        <li class="flex justify-between"><span>Tính ứng dụng thực tế</span><span class="text-white">30%</span></li>
-                        <li class="flex justify-between"><span>Chất lượng Prompt</span><span class="text-white">20%</span></li>
-                        <li class="flex justify-between"><span>Trình bày & Đóng gói</span><span class="text-white">10%</span></li>
-                        <li class="flex justify-between"><span>Kiểm chứng & Trích dẫn</span><span class="text-white">10%</span></li>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex justify-between border-b border-slate-700 pb-2"><span>Đầy đủ 05 nhiệm vụ</span><span class="text-white font-bold">30%</span></li>
+                        <li class="flex justify-between border-b border-slate-700 pb-2"><span>Tính ứng dụng thực tế</span><span class="text-white font-bold">30%</span></li>
+                        <li class="flex justify-between border-b border-slate-700 pb-2"><span>Chất lượng Prompt</span><span class="text-white font-bold">20%</span></li>
+                        <li class="flex justify-between border-b border-slate-700 pb-2"><span>Trình bày & Đóng gói</span><span class="text-white font-bold">10%</span></li>
+                        <li class="flex justify-between"><span>Độ chính xác & An toàn Y khoa</span><span class="text-white font-bold">10%</span></li>
                     </ul>
                 </div>
-                <div class="bg-white p-6 rounded-xl border border-slate-200">
-                    <h3 class="text-slate-800 font-bold mb-3 flex items-center">
-                        <span class="mr-2">📈</span> Đánh giá năng lực
+
+                <!-- Tự đánh giá năng lực với biểu đồ tương tác -->
+                <div class="lg:col-span-2 bg-white p-6 rounded-xl border border-slate-200">
+                    <h3 class="text-slate-800 font-bold mb-6 flex items-center text-lg border-b pb-3">
+                        <span class="mr-2">📈</span> Học viên tự đánh giá năng lực sau khóa học
                     </h3>
-                    <div class="chart-container">
-                        <canvas id="competencyChart"></canvas>
+                    
+                    <div class="flex flex-col md:flex-row gap-8 items-center">
+                        <!-- Cột Slider -->
+                        <div class="w-full md:w-1/2 space-y-5">
+                            <div>
+                                <label class="flex justify-between text-sm font-medium text-slate-700 mb-1">
+                                    <span>Prompt Engineering</span> 
+                                    <span id="val-prompt" class="font-bold text-teal-600">4</span>
+                                </label>
+                                <input type="range" id="slide-prompt" min="1" max="5" step="1" value="4" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-teal-600" oninput="updateChart()">
+                            </div>
+                            <div>
+                                <label class="flex justify-between text-sm font-medium text-slate-700 mb-1">
+                                    <span>Xử lý tài liệu (PDF/Text)</span> 
+                                    <span id="val-doc" class="font-bold text-teal-600">5</span>
+                                </label>
+                                <input type="range" id="slide-doc" min="1" max="5" step="1" value="5" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-teal-600" oninput="updateChart()">
+                            </div>
+                            <div>
+                                <label class="flex justify-between text-sm font-medium text-slate-700 mb-1">
+                                    <span>Kiểm chứng Y khoa</span> 
+                                    <span id="val-verify" class="font-bold text-teal-600">4</span>
+                                </label>
+                                <input type="range" id="slide-verify" min="1" max="5" step="1" value="4" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-teal-600" oninput="updateChart()">
+                            </div>
+                            <div>
+                                <label class="flex justify-between text-sm font-medium text-slate-700 mb-1">
+                                    <span>Đa phương tiện (Ảnh/Video)</span> 
+                                    <span id="val-media" class="font-bold text-teal-600">3</span>
+                                </label>
+                                <input type="range" id="slide-media" min="1" max="5" step="1" value="3" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-teal-600" oninput="updateChart()">
+                            </div>
+                            <div>
+                                <label class="flex justify-between text-sm font-medium text-slate-700 mb-1">
+                                    <span>Tự động hóa</span> 
+                                    <span id="val-auto" class="font-bold text-teal-600">4</span>
+                                </label>
+                                <input type="range" id="slide-auto" min="1" max="5" step="1" value="4" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-teal-600" oninput="updateChart()">
+                            </div>
+                            <p class="text-xs text-slate-400 italic mt-2">* Thang điểm 1-5. Kéo thanh trượt để cập nhật biểu đồ.</p>
+                        </div>
+
+                        <!-- Cột Chart -->
+                        <div class="w-full md:w-1/2">
+                            <div class="chart-container">
+                                <canvas id="competencyChart"></canvas>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -334,6 +383,32 @@
         }
 
         let competencyChart = null;
+
+        function getSliderValues() {
+            return [
+                parseInt(document.getElementById('slide-prompt').value),
+                parseInt(document.getElementById('slide-doc').value),
+                parseInt(document.getElementById('slide-verify').value),
+                parseInt(document.getElementById('slide-media').value),
+                parseInt(document.getElementById('slide-auto').value)
+            ];
+        }
+
+        function updateChart() {
+            // Cập nhật text hiển thị số điểm
+            document.getElementById('val-prompt').innerText = document.getElementById('slide-prompt').value;
+            document.getElementById('val-doc').innerText = document.getElementById('slide-doc').value;
+            document.getElementById('val-verify').innerText = document.getElementById('slide-verify').value;
+            document.getElementById('val-media').innerText = document.getElementById('slide-media').value;
+            document.getElementById('val-auto').innerText = document.getElementById('slide-auto').value;
+
+            // Cập nhật mảng data trong biểu đồ
+            if (competencyChart) {
+                competencyChart.data.datasets[1].data = getSliderValues();
+                competencyChart.update();
+            }
+        }
+
         function initChart() {
             const ctx = document.getElementById('competencyChart').getContext('2d');
             
@@ -344,19 +419,21 @@
             competencyChart = new Chart(ctx, {
                 type: 'radar',
                 data: {
-                    labels: ['Prompt Engineering', 'Xử lý tài liệu', 'Kiểm chứng', 'Đa phương tiện', 'Tự động hóa'],
+                    labels: ['Prompt', 'Xử lý tài liệu', 'Kiểm chứng', 'Media', 'Tự động hóa'],
                     datasets: [{
                         label: 'Trước khóa',
-                        data: [1, 2, 2, 1, 1],
+                        data: [1, 2, 2, 1, 1], // Dữ liệu cứng trước khóa học
                         backgroundColor: 'rgba(148, 163, 184, 0.2)',
                         borderColor: '#94a3b8',
-                        borderWidth: 1
+                        borderWidth: 1,
+                        pointBackgroundColor: '#94a3b8'
                     }, {
-                        label: 'Sau khóa',
-                        data: [4, 5, 4, 3, 4],
+                        label: 'Sau khóa (Tự đánh giá)',
+                        data: getSliderValues(), // Lấy dữ liệu động từ thanh trượt
                         backgroundColor: 'rgba(13, 148, 136, 0.2)',
                         borderColor: '#0d9488',
-                        borderWidth: 2
+                        borderWidth: 2,
+                        pointBackgroundColor: '#0d9488'
                     }]
                 },
                 options: {
@@ -365,11 +442,15 @@
                         r: {
                             beginAtZero: true,
                             max: 5,
-                            ticks: { stepSize: 1, display: false }
+                            ticks: { stepSize: 1, display: false },
+                            pointLabels: {
+                                font: { size: 11, family: "'Inter', sans-serif" },
+                                color: '#475569'
+                            }
                         }
                     },
                     plugins: {
-                        legend: { position: 'bottom', labels: { boxWidth: 10, font: { size: 10 } } }
+                        legend: { position: 'bottom', labels: { boxWidth: 12, font: { size: 11, family: "'Inter', sans-serif" } } }
                     }
                 }
             });
